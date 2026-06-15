@@ -20,10 +20,7 @@ export default function Home() {
       {/* ─── Minimal Header ──────────────────────────────────── */}
       <header className="h-16 flex items-center justify-between px-6 border-b border-[var(--color-border)] glass-dark fixed top-0 w-full z-50">
         <div className="flex items-center gap-3">
-          <div className="w-8 h-8 rounded-lg bg-[var(--color-primary)] flex items-center justify-center shadow-[0_0_15px_rgba(94,106,210,0.5)]">
-            <Zap className="w-4 h-4 text-white" />
-          </div>
-          <span className="font-semibold tracking-wide text-sm opacity-90">Atlas AI STRATEGIST</span>
+          <span className="text-2xl opacity-90 bg-clip-text text-transparent bg-gradient-to-r from-indigo-400 to-purple-400" style={{ fontFamily: 'cursive' }}>Atlas</span>
         </div>
         <nav className="flex gap-4">
           <button 
